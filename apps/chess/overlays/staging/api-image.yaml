@@ -7,7 +7,7 @@ spec:
     spec:
       initContainers:
         - name: wait-for-migration
-          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:913ce9376a6bc00c2fb49e0942ee913c6f69672031f15aa81714bec9f41c1967
+          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:3cea07f701547097fc2ce75edda0965b1f707d436279558e01ac9d21624176fb
       containers:
         - name: api
-          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:913ce9376a6bc00c2fb49e0942ee913c6f69672031f15aa81714bec9f41c1967
+          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:3cea07f701547097fc2ce75edda0965b1f707d436279558e01ac9d21624176fb
