@@ -10,3 +10,7 @@ Desired state for the Chess Opening API.
 
 Application and CI repository:
 https://github.com/Sailiek/project-02-devsecops-gitops-factory
+
+## Documentation
+
+[GitOps architecture, security and validation](docs/gitops.md)
