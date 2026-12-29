@@ -1,0 +1,13 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: chess-api
+spec:
+  template:
+    spec:
+      initContainers:
+        - name: wait-for-migration
+          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:3cea07f701547097fc2ce75edda0965b1f707d436279558e01ac9d21624176fb
+      containers:
+        - name: api
+          image: ghcr.io/sailiek/project-02-devsecops-gitops-factory@sha256:3cea07f701547097fc2ce75edda0965b1f707d436279558e01ac9d21624176fb

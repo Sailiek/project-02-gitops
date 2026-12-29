@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-2"
+  name: chess-app-config
+data:
+  LOG_LEVEL: INFO
+  CHESS_USERNAME: syntheticcoach
