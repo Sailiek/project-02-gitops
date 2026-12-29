@@ -1,0 +1,26 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: chess
+  namespace: argocd
+spec:
+  description: Chess Opening API GitOps
+  sourceRepos:
+    - https://github.com/Sailiek/project-02-gitops.git
+  destinations:
+    - server: https://kubernetes.default.svc
+      namespace: chess-staging
+    - server: https://kubernetes.default.svc
+      namespace: chess-production
+  clusterResourceWhitelist: []
+  namespaceResourceWhitelist:
+    - group: ""
+      kind: ConfigMap
+    - group: ""
+      kind: Service
+    - group: apps
+      kind: Deployment
+    - group: apps
+      kind: StatefulSet
+    - group: batch
+      kind: Job
