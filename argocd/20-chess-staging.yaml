@@ -13,5 +13,10 @@ spec:
     server: https://kubernetes.default.svc
     namespace: chess-staging
   syncPolicy:
+    automated:
+      enabled: true
+      prune: false
+      selfHeal: true
+      allowEmpty: false
     syncOptions:
       - FailOnSharedResource=true
