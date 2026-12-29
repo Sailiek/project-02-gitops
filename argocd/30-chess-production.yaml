@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: chess-production
+  namespace: argocd
+spec:
+  project: chess
+  source:
+    repoURL: https://github.com/Sailiek/project-02-gitops.git
+    targetRevision: main
+    path: apps/chess/overlays/production
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: chess-production
+  syncPolicy:
+    syncOptions:
+      - FailOnSharedResource=true
