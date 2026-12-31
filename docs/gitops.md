@@ -98,3 +98,7 @@ Further Kubernetes security hardening is planned for P02-S06.
 ## Security hardening
 
 See [Kubernetes and Database Security](security.md) for network isolation, RBAC, database privilege bootstrap and validation results.
+
+## Observability and autoscaling
+
+See [Scalability and SRE validation](observability.md) for the staging HPA configuration, reproducible load tests, benchmark results and laboratory SLOs.
