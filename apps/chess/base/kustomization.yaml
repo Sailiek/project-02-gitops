@@ -5,3 +5,4 @@ resources:
   - 20-postgres.yaml
   - 30-migrate.yaml
   - 40-api.yaml
+  - 50-network-policies.yaml
