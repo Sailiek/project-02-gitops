@@ -24,3 +24,5 @@ spec:
       kind: StatefulSet
     - group: batch
       kind: Job
+    - group: networking.k8s.io
+      kind: NetworkPolicy
