@@ -28,3 +28,5 @@ spec:
       kind: NetworkPolicy
     - group: ""
       kind: ServiceAccount
+    - group: autoscaling
+      kind: HorizontalPodAutoscaler

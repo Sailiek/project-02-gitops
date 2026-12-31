@@ -3,5 +3,14 @@ kind: Kustomization
 namespace: chess-staging
 resources:
   - ../../base
+  - 60-hpa.yaml
 patches:
   - path: api-image.yaml
+  - target:
+      group: apps
+      version: v1
+      kind: Deployment
+      name: chess-api
+    patch: |-
+      - op: remove
+        path: /spec/replicas
