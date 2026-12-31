@@ -1,6 +1,7 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
+  - 05-serviceaccounts.yaml
   - 10-config.yaml
   - 20-postgres.yaml
   - 30-migrate.yaml
