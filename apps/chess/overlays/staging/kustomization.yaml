@@ -14,4 +14,3 @@ patches:
     patch: |-
       - op: remove
         path: /spec/replicas
-  - path: readiness-failure.yaml
