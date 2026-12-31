@@ -24,6 +24,9 @@ are explicit administrator operations outside application reconciliation.
 
 ## Synchronization order
 
+- Wave -5: dedicated workload ServiceAccounts.
+- Wave -4: NetworkPolicy allow rules.
+- Wave -3: default-deny NetworkPolicies.
 - Wave -2: application configuration and PostgreSQL.
 - Wave -1: Alembic migration Job.
 - Wave 0: application Deployment and Service.
@@ -93,7 +96,7 @@ Both artifacts were published following successful application CI runs.
 - Image vulnerability exceptions from the application repository
   remain subject to their documented review and expiration policy.
 
-Further Kubernetes security hardening is planned for P02-S06.
+Workload security hardening was completed in P02-S06.
 
 ## Security hardening
 
@@ -102,3 +105,7 @@ See [Kubernetes and Database Security](security.md) for network isolation, RBAC,
 ## Observability and autoscaling
 
 See [Scalability and SRE validation](observability.md) for the staging HPA configuration, reproducible load tests, benchmark results and laboratory SLOs.
+
+## Failed rollout recovery
+
+See [Failed Release Detection and GitOps Recovery](resilience.md) for the controlled S08 failure and Git-based recovery.
