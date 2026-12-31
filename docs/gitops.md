@@ -94,3 +94,7 @@ Both artifacts were published following successful application CI runs.
   remain subject to their documented review and expiration policy.
 
 Further Kubernetes security hardening is planned for P02-S06.
+
+## Security hardening
+
+See [Kubernetes and Database Security](security.md) for network isolation, RBAC, database privilege bootstrap and validation results.
